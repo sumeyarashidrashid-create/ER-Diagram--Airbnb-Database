@@ -51,3 +51,6 @@ Booking_Payment:Booking has 1 Payment(1_1)
 Deliverables 
 -ER diagram file in 'draw.io format located in ERD/airbnb-erd.draw.io'
 PNG export of the diagram for visualiazation .
+ ##Github repository:alx-airbnb-database
+Directory:ERD
+File:requirement,md
