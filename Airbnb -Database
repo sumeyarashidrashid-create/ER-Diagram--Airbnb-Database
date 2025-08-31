@@ -1,0 +1,53 @@
+Task 0 -Project setup 
+objectives:Create a proper repo and folder structures to hold your Airbnb database work 
+Steps ;
+Define entities and reletationships (ER Diagram) 
+objectives;visualize the database design with entities and relationships 
+Entities and attributes 
+User 
+user-id (PK)
+name
+email
+phone -number 
+created-at 
+
+Propertyy 
+property-id (PK)
+user-id(FK_user) 
+title 
+description 
+location
+price-per-night 
+
+Booking 
+booking-id(PK) 
+user-id(FK-user) 
+property-id(FK_property) 
+check-in-date 
+check-out-date
+status
+
+Review
+
+review-id(PK)
+booking-id (FK_Booking)
+rating 
+comment
+created-at 
+
+Payment 
+payment-id(PK)
+booking -id(FK_Booking)
+amount
+payment-date 
+payment -method 
+Relationships
+user_property:1user can list many properties(1_many)
+User -Booking:1 user can make many Bookings (1_many)
+Property _Booking:1 Property can have many booking(1_many)
+Booking _Review :1 Booking can have 1 Review(1_1) 
+Booking_Payment:Booking has 1 Payment(1_1) 
+
+Deliverables 
+-ER diagram file in 'draw.io format located in ERD/airbnb-erd.draw.io'
+PNG export of the diagram for visualiazation .
